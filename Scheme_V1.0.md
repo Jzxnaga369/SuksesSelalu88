@@ -53,6 +53,7 @@ Daftar game yang terhubung ke platform.
 | id         | BIGINT PK    | ID game           |
 | name       | VARCHAR(100) | Nama game         |
 | provider   | VARCHAR(50)  | Provider game     |
+| api        | VARCHAR(20)  | active / inactive |
 | status     | VARCHAR(20)  | active / inactive |
 | created_at | TIMESTAMP    | Waktu registrasi  |
 
